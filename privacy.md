@@ -5,7 +5,7 @@
 **Provider:** Sebastian Johann, Lindelbrunnstraße 50, 76855 Annweiler am Trifels, Germany  
 **Contact:** [onceover.feedback@proton.me](mailto:onceover.feedback@proton.me)
 
-This privacy policy applies to the iPhone app Once Over in every country where it is available. The most important points first:
+This privacy policy applies to the iOS app Once Over in every country where it is available. The most important points first:
 
 - Your photos and videos never leave your iPhone. The app analyzes them on the device only.
 - The app needs no account, shows no ads, does not track you across other apps or websites and never sells your data.
