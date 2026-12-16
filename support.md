@@ -41,6 +41,14 @@ They are stored only in iCloud. The app never downloads photos from iCloud, so i
 **The app only sees some of my photos.**  
 You gave it access to selected photos only. To change that, tap the gear on Discover and then **Change selection** under Photo access, or allow full access in iPhone Settings › Apps › Once Over › Photos.
 
+## Reminders
+
+**How do I change or stop the On this day reminder?**  
+Tap the gear on Discover. Under Reminders, turn **On this day** off, or pick another **Time**. The reminder comes at most once a day, and only on days with photos from earlier years.
+
+**I turned the reminder on, but nothing comes.**  
+Notifications for Once Over may be off in iPhone Settings › Apps › Once Over › Notifications. The app plans the next reminders each time you open it, so open it now and then.
+
 ## Privacy
 
 Your photos and videos never leave your iPhone. The app analyzes them on the device, needs no account and shows no ads.
@@ -51,4 +59,4 @@ Details are in the [privacy policy](https://mshields2.github.io/onceover-legal/p
 
 ---
 
-Once Over is made by Sebastian Johann, Lindelbrunnstraße 50, 76855 Annweiler am Trifels, Germany.
+Once Over is made by Sebastian Johann
